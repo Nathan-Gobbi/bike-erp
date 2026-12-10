@@ -69,7 +69,7 @@ Pré-requisitos: Docker com Docker Compose, Python 3, [Invoke](https://www.pyinv
 e [pre-commit](https://pre-commit.com/) (`pipx install invoke pre-commit`).
 
 ```bash
-git clone git@github.com:Nathan-Gobbi/bike-erp.git
+git clone https://github.com/Nathan-Gobbi/bike-erp.git
 cd bike-erp
 
 invoke develop         # prepara o ambiente de desenvolvimento e os hooks do pre-commit
@@ -80,7 +80,8 @@ invoke resetdb --modules=bike_base,bike_workshop,bike_theme
 invoke start
 ```
 
-Acesse **http://localhost:18069** (usuário `admin`, senha `admin`).
+`invoke resetdb` recria o banco de desenvolvimento. Após a inicialização, acesse
+`http://localhost:18069` com o usuário e a senha de desenvolvimento `admin`.
 
 Outros comandos úteis:
 
